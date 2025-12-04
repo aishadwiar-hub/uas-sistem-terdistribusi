@@ -1,9 +1,9 @@
 # Analisis Ketahanan Sistem IoT Fault-Tolerant Dengan MQTT Broker Redundancy Terhadap Network Failure Dan Cyber Attack
 
 **Anggota Kelompok:**
-- Aisha Dwi Anindita Radianto - 256150100111003
-- Nada Nadhira Najwa Mazaya - 256150100111005
-- Abdurrahman Harish A. - 256150100111009
+- Aisha Dwi Anindita Radianto -     256150100111003
+- Nada Nadhira Najwa Mazaya   -     256150100111005
+- Abdurrahman Harish A.       -     256150100111009
 
 ---
 
@@ -742,3 +742,4 @@ Simulasi IoT Fault-Tolerant Project
 **Selamat mencoba! 🚀**
 
 Jika ada pertanyaan atau issue, cek log di console masing-masing terminal.
+
