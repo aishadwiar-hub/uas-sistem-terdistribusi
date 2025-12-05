@@ -11,6 +11,7 @@
 
 Simulasi sistem IoT yang menunjukkan ketahanan terhadap **Network Failure** dan **Cyber Attack**.
 dengan menerapkan Sistem Terdistribusi  : Availability dan Resilience
+
 **Komponen:**
 - **Node A** - Sensor dengan auto-failover (switch broker otomatis)
 - **Node B** - Edge computing (bisa jalan offline)
@@ -742,5 +743,6 @@ Simulasi IoT Fault-Tolerant Project
 **Selamat mencoba! 🚀**
 
 Jika ada pertanyaan atau issue, cek log di console masing-masing terminal.
+
 
 
